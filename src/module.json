@@ -1,0 +1,36 @@
+{
+  "id": "putty",
+  "name": "Putty",
+  "abbrev": "PTY",
+  "version": "0.0.1",
+  "author": "legsmechanical",
+  "description": "Two-oscillator subtractive synth with wave morphing",
+  "ui": "ui.js",
+  "dsp": "dsp.so",
+  "api_version": 2,
+  "capabilities": {
+    "audio_out": true,
+    "midi_in": true,
+    "chainable": true,
+    "component_type": "sound_generator",
+    "ui_hierarchy": {
+      "levels": {
+        "root": {
+          "label": "Putty",
+          "params": [
+            {"key": "wave", "label": "Wave", "type": "int", "min": 0, "max": 100, "default": 0, "step": 1},
+            {"key": "interval", "label": "Interval", "type": "int", "min": -24, "max": 24, "default": 0, "step": 1},
+            {"key": "cutoff", "label": "Cutoff", "type": "int", "min": 0, "max": 100, "default": 80, "step": 1},
+            {"key": "resonance", "label": "Res", "type": "int", "min": 0, "max": 100, "default": 10, "step": 1},
+            {"key": "env_depth", "label": "Env Depth", "type": "int", "min": -100, "max": 100, "default": 30, "step": 1},
+            {"key": "attack", "label": "Attack", "type": "int", "min": 1, "max": 8000, "default": 5, "step": 1},
+            {"key": "decay", "label": "Decay", "type": "int", "min": 1, "max": 8000, "default": 200, "step": 1},
+            {"key": "sustain", "label": "Sustain", "type": "int", "min": 0, "max": 100, "default": 70, "step": 1},
+            {"key": "release", "label": "Release", "type": "int", "min": 1, "max": 8000, "default": 300, "step": 1}
+          ],
+          "knobs": ["wave", "interval", "cutoff", "resonance", "env_depth", "attack", "decay", "sustain"]
+        }
+      }
+    }
+  }
+}

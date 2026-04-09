@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "download_url": "https://github.com/legsmechanical/schwung-putty/releases/download/v0.0.1/putty-module.tar.gz",
+  "name": "Putty",
+  "description": "Two-oscillator subtractive synth with wave morphing"
+}
